@@ -9,3 +9,6 @@ the program for the required operation is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/hadoop%20ICP_2/Source/code.txt)
 
+the code screen shots are:
+
+
