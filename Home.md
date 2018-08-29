@@ -7,4 +7,5 @@ in the second part of the ICP-2 we need to perform the the map reduce operation 
 
 the program for the required operation is:
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/hadoop%20ICP_2/Source/code.txt)
 
