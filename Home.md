@@ -13,4 +13,6 @@ the code screen shots are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/hadoop%20ICP_2/documentation/code1.PNG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/hadoop%20ICP_2/documentation/code%202.PNG)
+
 
