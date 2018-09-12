@@ -16,3 +16,5 @@ the working procedure for the Map reduce algorithm is shown below:
 
          Here the mapper first calculated all the mutual friends list for all the friends as key-value pairs.After in the shuffling phase we got the result as mutual friends for all users by step wise. We can observe the shuffled output in the flowchart image.
 
+After that the shuffled outputs are goes to the inputs for the reducer phase. In this phase the reducer produce the mutual friends between the two users, for example for A,B the Mutual friends are C,D. like that it gives the result of all the mutual friends between every two users.
+
