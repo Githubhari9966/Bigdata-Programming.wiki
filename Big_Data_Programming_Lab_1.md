@@ -30,6 +30,14 @@ the code for this algorithm is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code1_4.JPG)
 
+after the running the code through the Eclipse in the cloudera, the console screen is:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/console_1.JPG)
+
+the input for this algorithm is:
+
+
+
 
 
 
