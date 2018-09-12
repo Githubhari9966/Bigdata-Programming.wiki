@@ -8,3 +8,5 @@ the input for this problem is:
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/q1.JPG)
 
 the working procedure for the Map reduce algorithm is shown below:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/flow%20chart.jpg)
