@@ -7,6 +7,9 @@ the input for this problem is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/q1.JPG)
 
+## algorithm used:
+here we are using the Map reduce algorithm to calculate the mutual friends for all the users.
+
 the working procedure for the Map reduce algorithm is shown below:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/flow%20chart.jpg)
