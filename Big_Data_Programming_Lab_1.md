@@ -26,6 +26,8 @@ the code for this algorithm is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code1_2.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code1_3.JPG)
+
 
 
 
