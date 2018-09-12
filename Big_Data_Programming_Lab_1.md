@@ -10,3 +10,6 @@ the input for this problem is:
 the working procedure for the Map reduce algorithm is shown below:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/flow%20chart.jpg)
+
+here the mapper first calculated all the mutual friends list for all the friends as key-value pairs.
+
