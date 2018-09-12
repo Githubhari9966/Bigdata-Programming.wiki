@@ -20,4 +20,8 @@ We can observe the shuffled output in the flowchart image.
 
 After that the shuffled outputs are goes to the inputs for the reducer phase. In this phase the reducer produce the mutual friends between the two users, for example for A,B the Mutual friends are C,D. like that it gives the result of all the mutual friends between every two users.
 
-the code for this algorithm is :
+the code for this algorithm is:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code%201_1.JPG)
+
+
