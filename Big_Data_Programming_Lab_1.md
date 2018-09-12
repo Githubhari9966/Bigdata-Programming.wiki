@@ -7,12 +7,13 @@ the input for this problem is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/q1.JPG)
 
-## algorithm used:
+## Algorithm used:
 here we are using the Map reduce algorithm to calculate the mutual friends for all the users.
 
 the working procedure for the Map reduce algorithm is shown below:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/flow%20chart.jpg)
 
-here the mapper first calculated all the mutual friends list for all the friends as key-value pairs.
+here the mapper first calculated all the mutual friends list for all the friends as key-value pairs.After in the shuffling 
+phase we got the result as mutual friends for all users by step wise. We can observe the shuffled output in the flowchart image.
 
