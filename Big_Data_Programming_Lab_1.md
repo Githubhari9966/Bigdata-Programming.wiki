@@ -36,6 +36,11 @@ after the running the code through the Eclipse in the cloudera, the console scre
 
 the input for this algorithm is:
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/input%20for%20common%20friend.JPG)
+
+after processing all the steps involved we got the output as:
+
+
 
 
 
