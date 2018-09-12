@@ -4,3 +4,5 @@
 
 the objective in the first assignment of task 1 we need to find out the FACEBOOK mutual friends.
 the input for this problem is:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/q1.JPG)
