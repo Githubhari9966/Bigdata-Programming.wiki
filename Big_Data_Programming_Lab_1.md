@@ -1,0 +1,1 @@
+hello welcome to the wiki for the labassignement1 in Hadoop task.
