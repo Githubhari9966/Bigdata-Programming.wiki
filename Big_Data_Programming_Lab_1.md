@@ -65,7 +65,9 @@ the input for this algorithm is:
 
 Actually here the mapper splits all the inputs from the two text files.The mapper produces the output as key value pairs.Here we created the combiner, it calculates the average for those values and reducer will gives the final result.
 
-the output is: 
+the output is:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/output2.JPG) 
 
 
 
