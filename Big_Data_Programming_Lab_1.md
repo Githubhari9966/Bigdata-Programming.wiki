@@ -14,6 +14,7 @@ the working procedure for the Map reduce algorithm is shown below:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/flow%20chart.jpg)
 
+
 Here the mapper first calculated all the mutual friends list for all the friends as key-value pairs.After in the shuffling phase we got the result as mutual friends for all users by step wise. 
 
 We can observe the shuffled output in the flowchart image.
@@ -59,6 +60,8 @@ the code for this map reduce algorithm is:
 the input for this algorithm is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/input_file_2_1.JPG)
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/input_file_2_2.JPG)
 
 
 
