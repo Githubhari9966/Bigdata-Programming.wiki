@@ -47,7 +47,9 @@ after processing all the steps involved we got the output as:
 
 In the second task we need to calculate the average for text with map reduce algorithm.
 
-the code for this map reduce algorithm is
+the code for this map reduce algorithm is:
+
+
 
 
 
