@@ -49,6 +49,8 @@ In the second task we need to calculate the average for text with map reduce alg
 
 the code for this map reduce algorithm is:
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code2_1.JPG)
+
 
 
 
