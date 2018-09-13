@@ -63,6 +63,8 @@ the input for this algorithm is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/input_file_2_2.JPG)
 
+actually here the mapper splits all the inputs from the two text files.
+
 
 
 
