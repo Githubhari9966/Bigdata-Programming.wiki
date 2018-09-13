@@ -53,6 +53,13 @@ the code for this map reduce algorithm is:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code2_2.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_1/Documentation/code2_3.JPG)
+
+
+the input for this algorithm is:
+
+
+
 
 
 
