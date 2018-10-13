@@ -7,3 +7,7 @@ it gives the easy data summarization  and ad-hoc query analysis on large volume 
 
 hive supports primitive and complex data types. 
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_2/documentation/primitive.JPG)
+
+
+
