@@ -39,6 +39,11 @@ here are the screenshots for the quereis:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_2/documentation/hive_q5.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_2/documentation/hive%20_q6.JPG)
+
+
+
+
 
 
 
