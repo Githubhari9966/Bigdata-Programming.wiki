@@ -22,6 +22,10 @@ here are the screenshots for the procedure:
  Height array<INT>,Publisher STRING, Skin_color STRING, Alignment STRING, Weight array<INT>)
  row format delimited fields terminated by ',' stored as textfile.**
 
+data is loaded through the command:
+
+**load data local inpath '/home/cloudera/Downloads/heroes_information.csv' into table superheros;**
+
 
 
 
