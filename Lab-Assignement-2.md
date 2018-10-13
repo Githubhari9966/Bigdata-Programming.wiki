@@ -47,6 +47,8 @@ https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSI
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_2/documentation/hive_q9.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_2/documentation/hive_q10.JPG)
+
 
 
 
