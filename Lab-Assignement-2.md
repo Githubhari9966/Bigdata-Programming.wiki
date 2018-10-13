@@ -9,5 +9,16 @@ hive supports primitive and complex data types.
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_2/documentation/primitive.JPG)
 
+in the given data sets i took superheros data set:
+
+https://www.kaggle.com/claudiodavi/superhero-set/data
+
+
+creating the database and Hive table with help of queries.
+
+here are the screenshots for the procedure:
+
+
+
 
 
