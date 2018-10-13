@@ -18,6 +18,10 @@ creating the database and Hive table with help of queries.
 
 here are the screenshots for the procedure:
 
+**CREATE TABLE superheros (id STRING, name STRING, Gender STRING, Eye_color STRING, Race STRING, Hair_color STRING,
+ Height array<INT>,Publisher STRING, Skin_color STRING, Alignment STRING, Weight array<INT>)
+ row format delimited fields terminated by ',' stored as textfile.**
+
 
 
 
