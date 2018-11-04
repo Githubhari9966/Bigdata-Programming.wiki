@@ -45,6 +45,11 @@ the results for the for the queries are:
 
 5. accessing the column year, country, goals scored from the WorldCups data with the condition where GoalsScored grater than 100.
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q4.JPG)
+
+6.pattern recognition:
+
+
 
 
 
