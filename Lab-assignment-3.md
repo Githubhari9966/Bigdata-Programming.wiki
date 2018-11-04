@@ -24,7 +24,15 @@ https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSI
 
 the results for the for the queries are:
 
+1. here accessing the stadium column from dataframe1
+
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q1.JPG)
+
+2.using GroupBy by the city in Dataframe1
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q2.JPG)
+
+
 
 
 
