@@ -9,6 +9,14 @@ here is the code and output screenshots are
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/facebook_friends_code.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/2.out.JPG)
+
+question2:
+in this we need to create the data frames by using the input csv files. here i am using the FIFA worldcup datasets as the input files.
+
+here is the code:
+
+
 
 
 
