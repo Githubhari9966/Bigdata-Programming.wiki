@@ -32,6 +32,12 @@ the results for the for the queries are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q2.JPG)
 
+3. regester the data frame in the temporary view.
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q3.1.JPG)
+
+
+
 
 
 
