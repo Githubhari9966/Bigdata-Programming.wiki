@@ -93,10 +93,24 @@ DataFrame
 2. filter the goals scored grater than 100
 
 RDD:
+
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd2.1.JPG)
 
 Dataframe:
+
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd2.2.JPG)
+
+3. no.of times country hosting the worldcup
+
+RDD:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd3.1.JPG)
+
+Data Frame:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd3.2.JPG)
+
+
 
 
 
