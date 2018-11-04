@@ -51,6 +51,12 @@ the results for the for the queries are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q6.1.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q6.2.JPG)
+
+7.finding the average goals scored by grouping home_team_name
+
+
+
 
 
 
