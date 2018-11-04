@@ -49,6 +49,10 @@ the results for the for the queries are:
 
 6.pattern recognition:
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q6.1.JPG)
+
+
+
 
 
 
