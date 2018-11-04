@@ -22,6 +22,12 @@ now we need to implement some queries on the given datasets. here are the querie
 
 https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/source/queries.txt
 
+the results for the for the queries are:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q1.JPG)
+
+
+
 
 
 
