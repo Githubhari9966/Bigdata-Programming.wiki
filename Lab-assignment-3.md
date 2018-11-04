@@ -73,6 +73,9 @@ the results for the for the queries are:
 
 10.accessing the home team name as country and getting the count of it's goals with the condition of where home team goals are grater than or equal to 4 
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q10.1.JPG)
+
+
 
 
 
