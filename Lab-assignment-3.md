@@ -78,6 +78,21 @@ the results for the for the queries are:
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q10.2.JPG)
 
 
+part 2: In this we need to compare the results using RDD and Data Frames 
+
+1.getting year, country, goals scored from worldcups data  
+
+RDD
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd1.1.JPG)
+
+DataFrame
+
+
+
+
+
+
 
 
 
