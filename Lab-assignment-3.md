@@ -110,6 +110,29 @@ Data Frame:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd3.2.JPG)
 
+4.getting the average number of goals:
+
+RDD:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd4.2.JPG)
+
+Data Frame:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd4.1.JPG)
+
+
+5.getting the results for how many time USA hosts the world cup
+
+RDD:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd5.1.JPG)
+
+Data Frame:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd5.2.JPG)
+
+
+*********************************************** THANK YOU ****************************************************************
 
 
 
