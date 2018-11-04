@@ -5,5 +5,10 @@ facebook mutual friends: in this we need to find out the mutual friends or items
 
 here we took the input for this question is: https://umkc.app.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50
 
-here is the code:
+here is the code and output screenshots are
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/facebook_friends_code.JPG)
+
+
+
 
