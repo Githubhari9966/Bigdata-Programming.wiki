@@ -61,13 +61,17 @@ the results for the for the queries are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q8.JPG)
 
-9.query with descending order:
+9.getting the name of the home team name and it's maximum number of goals in the duration of 10 years from 2000 to 2010by grouping the home team name. 
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q9.1.JPG)
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q9.2.JPG)
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q9.3.JPG)
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q9.4.JPG)
+
+10.accessing the home team name as country and getting the count of it's goals with the condition of where home team goals are grater than or equal to 4 
 
 
 
