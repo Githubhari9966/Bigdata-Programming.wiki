@@ -63,6 +63,10 @@ the results for the for the queries are:
 
 9.query with descending order:
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/1_q9.1.JPG)
+
+
+
 
 
 
