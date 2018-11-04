@@ -1,6 +1,14 @@
 # Big Data programming Lab Assignment 3
 
+Name: Raji Trinadha Muppala
+
+Githublink:https://github.com/rmuppala/BigdataProg/tree/master/Lab3
+
+Name: Hari Naga Raju velivela
+
+
 question1:
+
 facebook mutual friends: in this we need to find out the mutual friends or items if we take friends as the input or the numbers as the input.
 
 here we took the input for this question is: https://umkc.app.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50
