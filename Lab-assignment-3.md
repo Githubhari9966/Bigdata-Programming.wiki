@@ -88,6 +88,12 @@ RDD
 
 DataFrame
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/rdd1.2.JPG)
+
+2. filter the goals scored grater than 100
+RDD:
+
+
 
 
 
