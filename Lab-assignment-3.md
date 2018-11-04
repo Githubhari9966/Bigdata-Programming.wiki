@@ -18,6 +18,12 @@ here is the code:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/Documentation/dataframe_code.JPG)
 
+now we need to implement some queries on the given datasets. here are the queries we have developed.
+
+https://github.com/Githubhari9966/Bigdata-Programming/blob/master/BDP%20LAB_ASSIGNMENT_3/source/queries.txt
+
+
+
 
 
 
