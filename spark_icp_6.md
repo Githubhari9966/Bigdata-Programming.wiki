@@ -70,6 +70,12 @@ Each node in the network is initially assigned to its own community. At every su
 LPA is a standard community detection algorithm for graphs. It is very inexpensive computationally, although (1) convergence is not guaranteed and (2) one can end up with trivial solutions
 
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/lpa.JPG)
+
+BFS:
+
+
+
 
 
 
