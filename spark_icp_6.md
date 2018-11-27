@@ -54,6 +54,9 @@ There are two implementations of PageRank.
 --> The first one uses the org.apache.spark.graphx.graph interface with aggregateMessages and runs PageRank for a fixed number of iterations. This can be executed by setting maxIter.
 -->The second implementation uses the org.apache.spark.graphx.Pregel interface and runs PageRank until convergence and this can be run by setting tol.
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/page%20rank.1.JPG)
+
+
 
 
 
