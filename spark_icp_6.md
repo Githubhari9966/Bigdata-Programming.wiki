@@ -77,6 +77,12 @@ BFS:
 Breadth-first search (BFS) finds the shortest path(s) from one vertex (or a set of vertices) to another vertex (or a set of vertices). The beginning and end vertices are specified as Spark DataFrame expressions.
 
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/bfs.JPG)
+
+
+************************************* Thank you ********************************************
+
+
 
 
 
