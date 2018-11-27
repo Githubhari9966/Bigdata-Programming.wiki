@@ -18,4 +18,8 @@ using the trip data and station data files create the dataframes. the code for t
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/code1.JPG)
 
+the data frames are:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/DF1.JPG)
+
 
