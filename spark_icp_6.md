@@ -74,6 +74,10 @@ LPA is a standard community detection algorithm for graphs. It is very inexpensi
 
 BFS:
 
+Breadth-first search (BFS) finds the shortest path(s) from one vertex (or a set of vertices) to another vertex (or a set of vertices). The beginning and end vertices are specified as Spark DataFrame expressions.
+
+
+
 
 
 
