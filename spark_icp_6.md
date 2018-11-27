@@ -1,9 +1,9 @@
 # ICP_6 Spark
 
 
-Name: Raji Trinadha Muppala, 6
-
-      Hari naga raju velivela, 12
+Name:
+       Raji Trinadha Muppala, 6
+       Hari naga raju velivela, 12
 
 you tube video link:  https://www.youtube.com/watch?v=RY-MjUNZ5EE&feature=youtu.be
 
