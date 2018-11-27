@@ -1,6 +1,13 @@
 # ICP_6 Spark
 
 
+Name: Raji Trinadha Muppala, 6
+
+      Hari naga raju velivela, 12
+
+you tube video link:  https://www.youtube.com/watch?v=RY-MjUNZ5EE&feature=youtu.be
+
+
 as part of the spark module icp_6 we need to perform some operations on the graphframe.
 
 
