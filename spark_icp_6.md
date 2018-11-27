@@ -42,6 +42,10 @@ triangle count gives the number of triangle count passing through the each verte
 
 4.finding the shortest path:
 
+Computes shortest paths from each vertex to the given set of landmark vertices, where landmarks are specified by vertex ID. Note that this takes edge direction into account.
+
+
+
 
 
 
