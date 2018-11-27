@@ -59,6 +59,18 @@ There are two implementations of PageRank.
 6.now saving the graphs to a file. for this those graphs are stored as parquet files.
 
 
+7.Bonus:
+
+label propagation algorithm:
+
+ Label Propagation Algorithm for detecting communities in networks.
+
+Each node in the network is initially assigned to its own community. At every superstep, nodes send their community affiliation to all neighbors and update their state to the mode community affiliation of incoming messages.
+
+LPA is a standard community detection algorithm for graphs. It is very inexpensive computationally, although (1) convergence is not guaranteed and (2) one can end up with trivial solutions
+
+
+
 
 
 
