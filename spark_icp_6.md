@@ -44,6 +44,20 @@ triangle count gives the number of triangle count passing through the each verte
 
 Computes shortest paths from each vertex to the given set of landmark vertices, where landmarks are specified by vertex ID. Note that this takes edge direction into account.
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/shortest%20path.JPG)
+
+
+5.page rank algorithm:
+
+There are two implementations of PageRank.
+
+--> The first one uses the org.apache.spark.graphx.graph interface with aggregateMessages and runs PageRank for a fixed number of iterations. This can be executed by setting maxIter.
+-->The second implementation uses the org.apache.spark.graphx.Pregel interface and runs PageRank until convergence and this can be run by setting tol.
+
+
+
+
+
 
 
 
