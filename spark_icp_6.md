@@ -30,6 +30,12 @@ the data frames are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/edges.JPG)
 
+3.Triangle count:
+
+triangle count gives the number of triangle count passing through the each vertex.
+
+
+
 
 
 
