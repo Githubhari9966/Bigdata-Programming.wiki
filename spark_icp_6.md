@@ -11,3 +11,7 @@ Find Shortest Paths w.r.t. Landmarks
 Apply Page Rank algorithm on the dataset
 
 Save graphs generated to a file
+
+1.data frame creation:
+
+using the trip data and station data files create the dataframes. the code for the data frame creation is:
