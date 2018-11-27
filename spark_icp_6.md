@@ -15,3 +15,7 @@ Save graphs generated to a file
 1.data frame creation:
 
 using the trip data and station data files create the dataframes. the code for the data frame creation is:
+
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/code1.JPG)
+
+
