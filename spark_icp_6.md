@@ -24,4 +24,7 @@ the data frames are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/DF2.JPG)
 
+2. creating the graph by providing the above two dataframes as inputs and here are the vertices and edges of that graph.
+
+
 
