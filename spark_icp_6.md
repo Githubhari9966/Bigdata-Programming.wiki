@@ -56,6 +56,9 @@ There are two implementations of PageRank.
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/page%20rank.1.JPG)
 
+6.now saving the graphs to a file. for this those graphs are stored as parquet files.
+
+
 
 
 
