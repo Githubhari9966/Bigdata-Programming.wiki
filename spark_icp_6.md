@@ -22,4 +22,6 @@ the data frames are:
 
 ![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/DF1.JPG)
 
+![](https://github.com/Githubhari9966/Bigdata-Programming/blob/master/spark_icp6/Documentation/DF2.JPG)
+
 
